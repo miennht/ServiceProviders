@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "applicationId": "fantasticmassage.com",
+  "variantType": "BASE_APK",
+  "elements": [
+    {
+      "outputType": {
+        "type": "BUNDLE_MANIFEST"
+      },
+      "apkData": {
+        "type": "MAIN",
+        "splits": [],
+        "versionCode": 51,
+        "versionName": "5.1",
+        "outputFile": "app-debug.apk",
+        "fullName": "debug",
+        "baseName": "debug",
+        "dirName": ""
+      },
+      "path": "AndroidManifest.xml",
+      "properties": {
+        "packageId": "fantasticmassage.com",
+        "split": "",
+        "minSdkVersion": "21"
+      }
+    }
+  ]
+}

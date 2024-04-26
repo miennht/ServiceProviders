@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="debug" strict="true" name="FMSLog" packages="com.fms.FMSRestfulWS">
+  <Properties>
+  	<Property name="BASE_DIR">/FMSLogging</Property><!-- Note: the /FMSLogging creates the folder in C: directory, the ./FMSLogging or ../FMSLogging creates the folder in Users/<user> directory -->
+    <Property name="ROLLING_FILE_NAME_PATTERN">${BASE_DIR}/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz</Property> -->
+    <Property name="LAYOUT_PATTERN">DATE:%d LOG_LEVEL:%p CLASS:%C{1.} THREAD:[%t] ID:%X{id} IPADDRESS:%X{ipAddress} HOST:%X{hostName} METHOD:%X{methodName} LOGIN_ID:%X{loginId} CUSTOMER_ID:%X{customerId} ORDER_ID:%X{orderId} TRANSACTION_ID:%X{transactionId} LOG_MESSAGE:%m%n</Property>
+  </Properties>
+  <Filter type="ThresholdFilter" level="trace"/>
+ 
+  <Appenders>
+    <Appender type="Console" name="STDOUT">
+      <Layout type="PatternLayout" pattern="%m MDC%X%n"/>
+      <Filters>
+        <Filter type="MarkerFilter" marker="FLOW" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <Filter type="MarkerFilter" marker="EXCEPTION" onMatch="DENY" onMismatch="ACCEPT"/>
+      </Filters>
+    </Appender>
+    <Appender type="Console" name="FLOW">
+      <Layout type="PatternLayout" pattern="%C{1}.%M %m %ex%n"/><!-- class and line number -->
+      <Filters>
+        <Filter type="MarkerFilter" marker="FLOW" onMatch="ACCEPT" onMismatch="NEUTRAL"/>
+        <Filter type="MarkerFilter" marker="EXCEPTION" onMatch="ACCEPT" onMismatch="DENY"/>
+      </Filters>
+    </Appender>
+    
+    <RollingFile name="DailyLog" filePattern="${ROLLING_FILE_NAME_PATTERN}">
+        <PatternLayout>
+        	<Pattern>${LAYOUT_PATTERN}</Pattern>
+      	</PatternLayout>
+        <Policies>
+            <OnStartupTriggeringPolicy/>
+            <SizeBasedTriggeringPolicy size="250 MB"/>
+            <TimeBasedTriggeringPolicy/>
+        </Policies>
+    </RollingFile>
+	
+	<JDBC name="DB" tableName="CMC_LOG_LOGFILE">
+		<ConnectionFactory class="com.fms.DBConnection.DBConnection" method="getConnection" />
+		<Column name="LOG_ID" pattern="%X{id}"/>
+		<Column name="LOG_DATE" isEventTimestamp="true" />
+		<Column name="LOG_CLASS" pattern="%class{1.}"/>
+		<Column name="LOG_METHOD" pattern="%X{methodName}"/>
+		<Column name="LOG_THREAD" pattern="%thread"/>
+		<Column name="LOG_LEVEL" pattern="%level"/>
+		<Column name="LOG_IP_ADDRESS" pattern="%X{ipAddress}"/>
+		<Column name="LOG_HOST" pattern="%X{hostName}"/>
+		<Column name="LOG_LOGIN_ID" pattern="%X{loginId}"/>
+		<Column name="LOG_CUSTOMER_ID" pattern="%X{customerId}"/>
+		<Column name="LOG_ORDER_ID" pattern="%X{orderId}"/>
+		<Column name="LOG_TRANSACTION_ID" pattern="%X{transactionId}"/> 
+		<Column name="LOG_DESCRIPTION" pattern="%message"/>
+		<Column name="SYS_LAST_UPD_DT" isEventTimestamp="true"/>
+		<Column name="SYS_LAST_UPD_USER" pattern="%X{loginId}"/>
+		<Column name="SYS_DBUSER_ID" pattern="%X{loginId}"/>
+    </JDBC>
+  </Appenders>
+ 
+  <Loggers>
+    <Logger name="com.fms.FMSRestfulWS" level="debug" additivity="false">
+	    <Filter type="ThreadContextMapFilter">
+	        <KeyValuePair key="test" value="123"/>
+	    </Filter>
+      <AppenderRef ref="STDOUT"/>
+    </Logger>
+ 
+    <Logger name="com.fms.jersey" level="info" additivity="false">
+    	<AppenderRef ref="DailyLog"/>
+    	<AppenderRef ref="DB"/>
+    </Logger>
+	
+    <!--<Root level="trace">-->
+    <Root level="info">	
+      	<AppenderRef ref="STDOUT"/>
+    </Root>
+  </Loggers>
+ 
+</Configuration>

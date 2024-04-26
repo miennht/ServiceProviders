@@ -1,0 +1,63 @@
+package fantasticmassage.com;
+
+import android.content.Context;
+import android.os.AsyncTask;
+
+import org.apache.commons.io.IOUtils;
+import org.json.JSONArray;
+import org.json.JSONException;
+
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.util.ArrayList;
+
+import DAO.User;
+import utility.Params;
+
+public class UpdatePasswordAsync extends AsyncTask<User,Void, ArrayList> {
+    public static final String URL_UPDATE_PASSWORD = "http://" + Params.FMS_IP + Params.FMS_PORT + "/" + Params.FMS_WEBSERVICE_PACKAGENAME + "/login/updatepassword";
+    Context mContext;
+    public UpdatePasswordAsyncResponseInterface delegate = null;
+    public UpdatePasswordAsync(Context context){
+        mContext = context;
+    }
+    @Override
+    public ArrayList doInBackground(User... userLists){
+        ArrayList<Integer> updatedUserIds = null;
+        User user = userLists[0];
+        String finalUrl = this.URL_UPDATE_PASSWORD;
+        finalUrl += "?username=" + user.getUserId();
+        finalUrl += "&password=" + user.getPassword();
+        finalUrl += "&modifyuser=" + user.getUserId();
+        System.out.println("Inside UpdateUserAsync, doInBackGround, finalUrl: " + finalUrl);
+        try {
+            System.out.println("Inside UpdateUserAsync, doInBackground, inside try, finalUrl: " + finalUrl);
+            URL url = new URL(finalUrl);
+            System.out.println("Inside UpdateUserAsync, doInBackground, inside try, url: " + url);
+            HttpURLConnection httpURLConnection = (HttpURLConnection) url.openConnection();
+            httpURLConnection.connect();
+            System.out.println("Inside UpdateUserAsync, doInBackground, inside try, httpURLConnection: ");
+            String result = IOUtils.toString(httpURLConnection.getInputStream(), "UTF-8");
+            System.out.println("Inside UpdateUserAsync, doInBackground, inside try, result:  " + result);
+            try {
+                JSONArray jsonArr = new JSONArray(result);
+                String updatedUserCks = jsonArr.toString();
+                updatedUserIds = (ArrayList<Integer>) User.fromJsonToJava(updatedUserCks);
+                System.out.println("Inside doInBackground, Inside try, updatedUserIds: " + updatedUserIds);
+
+            } catch (JSONException e) {
+                e.printStackTrace();
+            }
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return updatedUserIds;
+    }
+    @Override
+    public void onPostExecute(ArrayList updatedUserIds) {
+        super.onPostExecute(updatedUserIds);
+        delegate.processUpdatePasswordFinish(updatedUserIds);
+    }
+
+}

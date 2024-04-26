@@ -1,0 +1,82 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/FMSBackgroundColor">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="5dp"
+                android:paddingTop="5dp"
+                android:text="Delivery from"/>
+
+            <TextView
+                android:id="@+id/fragment_manage_orders_first_txtFromDt"
+                android:layout_width="75dp"
+                android:layout_height="wrap_content"
+                android:inputType="date"
+                android:background="@color/FMSWhite"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="5dp"
+                android:text="to" />
+
+            <TextView
+                android:id="@+id/fragment_manage_orders_first_txtToDt"
+                android:layout_width="75dp"
+                android:layout_height="wrap_content"
+                android:inputType="date"
+                android:background="@color/FMSWhite"/>
+
+            <ImageButton
+                android:id="@+id/fragment_manage_orders_first_btnSearch"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:paddingLeft="3dp"
+                app:srcCompat="?android:attr/actionModeWebSearchDrawable" />
+
+            <ImageButton
+                android:id="@+id/fragment_manage_orders_first_btnClear"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:paddingLeft="3dp"
+                app:srcCompat="@android:drawable/ic_notification_clear_all" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <TextView
+                android:id="@+id/fragment_manage_orders_first_txtNotice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:visibility="gone"
+                android:textAppearance="@style/TextAppearance.AppCompat.Small"
+                android:textColor="@color/FMSTextGreen" />
+        </LinearLayout>
+        <ListView
+            android:id="@+id/fragment_manage_orders_first_lstOrderList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="5dp" />
+    </LinearLayout>
+</RelativeLayout>
+

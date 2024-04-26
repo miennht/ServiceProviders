@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/bottom_nav_mnuProfile"
+        android:title="Profile"
+        android:icon="@drawable/fms_icon_profile_foreground"/>
+
+    <item
+        android:id="@+id/bottom_nav_mnuProduct"
+        android:title="Product"
+        android:icon="@drawable/fms_icon_addproduct_foreground"/>
+    <item
+        android:id="@+id/bottom_nav_mnuOrder"
+        android:title="Order"
+        android:icon="@drawable/fms_icon_business_foreground"/>
+    <item
+        android:id="@+id/bottom_nav_mnuBankAccount"
+        android:title="Account"
+        android:icon="@drawable/fms_icon_bankaccount_foreground"/>
+    <item
+        android:id="@+id/bottom_nav_mnuDocument"
+        android:title="Document"
+        android:icon="@drawable/fms_icon_document_foreground"/>
+</menu>

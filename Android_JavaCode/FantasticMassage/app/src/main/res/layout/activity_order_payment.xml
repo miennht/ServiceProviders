@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:androidx.fragment.app.Fragmentandroid="http://schemas.android.com/apk/res-auto"
+    android:background="@color/FMSWhite"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/order_payment_details_btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left|top"
+        android:background="@color/FMSBlack"
+        android:src="@drawable/fms_icon_back" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.3dp"
+        android:layout_weight="0.00"
+        android:background="@color/FMSBlack" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:showDividers="beginning">
+
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="Total Amount" />
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="@string/fms_currency" />
+        <EditText
+            android:id="@+id/order_payment_edtTotalAmount"
+            style="@style/FMSTheme.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right">
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="SubTotal" />
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="@string/fms_currency" />
+        <EditText
+            android:id="@+id/order_payment_edtSubTotal"
+            style="@style/FMSTheme.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right">
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="Tax" />
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="@string/fms_currency" />
+        <EditText
+            android:id="@+id/order_payment_edtTax"
+            style="@style/FMSTheme.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right">
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="Promotions" />
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="@string/fms_currency" />
+        <EditText
+            android:id="@+id/order_payment_edtPromotion"
+            style="@style/FMSTheme.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:showDividers="beginning"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/FMSTheme.Label"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="At address" />
+
+        <EditText
+            android:id="@+id/order_payment_edtWhere"
+            style="@style/FMSTheme.Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"/>
+
+        <requestFocus />
+
+        <TabWidget
+        android:id="@android:id/tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:showDividers="beginning">
+
+        <TextView
+            android:id="@+id/order_payment_lblWhen"
+            style="@style/FMSTheme.Label"
+            android:layout_width="90dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:text="At date, time" />
+
+        <TextView
+            android:id="@+id/order_payment_txtDate"
+            style="@style/FMSTheme.Text"
+            android:layout_width="160dp"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/order_payment_lblWhen"
+            android:background="@drawable/fms_button_android_grey"/>
+
+        <TextView
+            android:id="@+id/order_payment_txtTime"
+            style="@style/FMSTheme.Text"
+            android:layout_width="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/order_payment_txtDate"
+            android:background="@drawable/fms_button_android_grey"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:showDividers="beginning">
+        <Button
+            android:id="@+id/order_payment_btnPayment"
+            style="@style/FMSTheme.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="PROCESS PAYMENT" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/order_payment_txtPaymentFinish"
+            style="@style/FMSTheme.Information"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="5dp"
+            android:layout_gravity="center"/>
+
+    </LinearLayout>
+
+    <WebView
+        android:id="@+id/webView1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible"
+        tools:visibility="invisible"></WebView>
+
+</LinearLayout>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/fragment_register_customer_paymentsummary"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp"
+    android:weightSum="1"
+    android:clickable="true"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+    android:background="@color/FMSWhite">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/FMSWhite"
+        android:layout_gravity="top|center"
+        android:orientation="horizontal">
+        <ImageButton
+            android:id="@+id/fragment_manage_payments_btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left|top"
+            android:background="#000000"
+            android:src="@drawable/fms_icon_back"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/FMSWhite"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="5dp"
+                android:paddingTop="5dp"
+                android:text="Payments created within"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp">
+
+            <RadioGroup
+                android:id="@+id/fragment_manage_payments_rdgDate"
+                android:layout_width="110dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="left"
+                android:background="@null"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/fragment_manage_payments_rdoThisMonth"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="This month"/>
+
+                <RadioButton
+                    android:id="@+id/fragment_manage_payments_rdoDateRange"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="From                     " />
+            </RadioGroup>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_gravity="bottom">
+
+                <EditText
+                    android:id="@+id/fragment_manage_payments_rdoDateRange_txtFromDt"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    style="@style/FMSTheme.Label"
+                    android:hint="mm/dd/yyyy"
+                    android:inputType="date"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingRight="5dp"
+                    android:text="to" />
+                <EditText
+                    android:id="@+id/fragment_manage_payments_rdoDateRange_txtToDt"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    style="@style/FMSTheme.Label"
+                    android:hint="mm/dd/yyyy"
+                    android:inputType="date"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="5dp"
+                android:paddingTop="5dp"
+                android:text="Payments status"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <CheckBox
+                android:id="@+id/fragment_manage_payments_chkAuthorized"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Authorized" />
+
+            <CheckBox
+                android:id="@+id/fragment_manage_payments_chkSubmitted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submitted For Settlement" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <CheckBox
+                android:id="@+id/fragment_manage_payments_chkSettled"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Settled       " />
+
+            <CheckBox
+                android:id="@+id/fragment_manage_payments_chkVoided"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voided        " />
+            <CheckBox
+                android:id="@+id/fragment_manage_payments_chkOther"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Other" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <Button
+            android:id="@+id/fragment_manage_payments_btnSearch"
+            style="@style/FMSTheme.Button"
+            android:layout_width="180dp"
+            android:layout_gravity="center"
+            android:text="Search >>"/>
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.3dp"
+        android:background="#000000" />
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="160dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="right"
+                    android:paddingRight="10dp"
+                    android:text="Total Sales Volume" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="left"
+                    android:paddingLeft="10dp"
+                    android:text="Your Income" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/fragment_manage_payments_incoming_txtSaleTotal"
+                    android:layout_width="160dp"
+                    android:layout_height="wrap_content"
+                    style="@style/FMSTheme.Label.XLarge"
+                    android:textColor="@color/FMSTextGreen"
+                    android:gravity="right"
+                    android:paddingRight="10dp" />
+                <TextView
+                    android:id="@+id/fragment_manage_payments_incoming_txtIncomeTotal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/FMSTheme.Label.XLarge"
+                    android:textColor="@color/FMSTextGreen"
+                    android:gravity="left"
+                    android:paddingLeft="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1">
+                <TextView
+                    android:layout_width="60dp"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:text="Order #" />
+                <TextView
+                    android:layout_width="65dp"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="5dp"
+                    android:inputType="text"
+                    android:text="Payment#" />
+                <TextView
+                    android:layout_width="60dp"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="5dp"
+                    android:inputType="text"
+                    android:text="Total" />
+                <TextView
+                    android:layout_width="70dp"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="5dp"
+                    android:inputType="text"
+                    android:text="CreatedDT" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="5dp"
+                    android:inputType="text"
+                    android:text="Status" />
+            </LinearLayout>
+            <ListView
+                android:id="@+id/fragment_manage_payments_lstPaymentList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

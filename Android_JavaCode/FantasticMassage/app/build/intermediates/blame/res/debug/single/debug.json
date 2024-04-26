@@ -1,0 +1,418 @@
+[
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_background_sunset.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_background_sunset.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_profile_foreground.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_profile_foreground.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_map_action_bar.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_map_action_bar.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_paymentsummary_iteminlist.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_paymentsummary_iteminlist.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_order.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_order.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_order_iteminlist_past.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_order_iteminlist_past.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_validate_token.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_validate_token.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_banner.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_banner.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_launcher_long_round.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_launcher_long_round.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_marker1.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_marker1.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_menu_payment.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_menu_payment.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_creditcard1.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_creditcard1.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_forget_password.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_forget_password.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_menu_payment_payment_details_add.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_menu_payment_payment_details_add.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_product_footerview.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_product_footerview.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_icon_close.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_icon_close.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_orders_tobedeleted.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_orders_tobedeleted.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_order_iteminlist_upcoming.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_order_iteminlist_upcoming.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_forget_password_finish.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_forget_password_finish.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_manage_orders_tobedeleted.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_manage_orders_tobedeleted.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_therapist.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_therapist.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_product.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_product.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_password_new_password.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_password_new_password.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_menu_orders.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_menu_orders.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_bank_account.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_bank_account.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_button_android_grey.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_button_android_grey.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_icon_creditcard3.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_icon_creditcard3.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_button_pressed_white.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_button_pressed_white.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_delete.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_delete.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_order_iteminlist_past.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_order_iteminlist_past.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_orders_tab_past.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_orders_tab_past.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_icon_next.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_icon_next.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_marker2.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_marker2.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_icon_back.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_icon_back.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_banner_foreground.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_banner_foreground.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_button_forgetpassword.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_button_forgetpassword.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_order_iteminlist_upcoming.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_order_iteminlist_upcoming.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_button_custom.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_button_custom.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_welcomeback.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_welcomeback.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_account_link.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_account_link.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_order_item_details.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_order_item_details.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_document_foreground.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_document_foreground.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\menu_map_menu.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\menu\\map_menu.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_banner_background.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_banner_background.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_order_item_details.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_order_item_details.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_login.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_button_background_lavender.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_button_background_lavender.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_bankaccount_foreground.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_bankaccount_foreground.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_customer.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_customer.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_button_noaccount.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_button_noaccount.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_product_item.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_product_item.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_map_toolbar.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_map_toolbar.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_init.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_init.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_paypal1.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_paypal1.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_account.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_account.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_scrollbar_style.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\scrollbar_style.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_launcher_round.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_launcher_round.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_orders_tab_upcoming.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_orders_tab_upcoming.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_menu_payment_add_payment_method.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_menu_payment_add_payment_method.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_email.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_email.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_addproduct_foreground.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_addproduct_foreground.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_orders_tab_upcoming.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_orders_tab_upcoming.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_map.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_map.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_phone_confirmation.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_phone_confirmation.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_backgroundcheck.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_backgroundcheck.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_icon_continue5.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_icon_continue5.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_orders_second.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_orders_second.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_payment_item_list.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_payment_item_list.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_button_focused_grey.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_button_focused_grey.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_close.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_close.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_business_foreground.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_business_foreground.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_password.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_password.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_marker3.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_marker3.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_add_product.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_add_product.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_customer_tobedeleted.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_customer_tobedeleted.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_last_name.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_last_name.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_orders_tab_past.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_orders_tab_past.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_orders_second.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_orders_second.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_settings.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_button_save.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_button_save.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_order_payment.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_order_payment.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_fms_icon_question.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable-xhdpi\\fms_icon_question.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_visa.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_visa.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_sms.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_sms.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_first_name.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_first_name.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\menu_bottom_nav_menu_customer.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\menu\\bottom_nav_menu_customer.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_register_product_headerview.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_register_product_headerview.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\menu_product_menu.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\menu\\product_menu.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_button_background_lavender.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_button_background_lavender.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_menu_orders_first.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_menu_orders_first.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_paymentsummary.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_paymentsummary.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_menu_payment_payment_details_view.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_menu_payment_payment_details_view.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_manage_orders_first.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_manage_orders_first.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_actionbar.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_actionbar.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_map_activity_product.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_map_activity_product.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_validate_token.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_validate_token.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_toolbar_black.png.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_toolbar_black.png"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\menu_bottom_nav_menu_therapist.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\menu\\bottom_nav_menu_therapist.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_next_foreground.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_next_foreground.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_edit_phone.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\activity_edit_phone.xml"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\drawable_fms_icon_edit.jpg.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\drawable\\fms_icon_edit.jpg"
+    },
+    {
+        "merged": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_register_customer_profile.xml.flat",
+        "source": "C:\\LENOVO\\DDrive\\FMS_ToAWS\\WORKING\\Android_JavaCode_Working\\FantasticMassage\\app\\src\\main\\res\\layout\\fragment_register_customer_profile.xml"
+    }
+]

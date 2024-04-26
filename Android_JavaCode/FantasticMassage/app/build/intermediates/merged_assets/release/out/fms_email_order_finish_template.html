@@ -1,0 +1,208 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <title>FantasticMassage Email Design</title>
+    </head>
+    <style>
+        @media only screen and (max-device-width: 480px) {
+			.page {
+				padding-left:0px;
+				padding-bottom:0px;
+				padding-right:0px;
+				padding-top:0px;
+			}
+			.body {
+				padding: 10px !important;
+			}
+			#airmail-line {
+				margin: 0 -10px !important;
+			}
+			.header {
+				font-size: 16px !important;
+			}
+			.headline {
+				font-size: 20px !important;
+			}
+			#screenshot {
+				width: 275px;
+				height: 190px;
+			}
+			 
+			.tableFixHead{/*This combination works okay on the phone but the data is stick together */
+				max-height: 500px;
+				overflow: auto; /*overflow-y: auto and without relative makes the shorter data displays properly*/
+				position: relative; /*overflow-y: auto and position: relative and th position: sticky and top:0 makes the longer data scroll. However, the combination makes the entire table insanse*/
+			}	 
+			.tableFixHead thead th { 
+				position: sticky; top: 0;   				
+			}
+
+			.background-color: #F0F0F0
+    }
+    </style>
+    <body onload="loadFromAndroid()">
+		<table border="1" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse"> 
+			<!--Header Section-->
+			<tr valign="top" align="center" style="font-family:'Open Sans', Arial, sans-serif; font-size:22px">
+				<td>
+					<!--Banner section-->
+					<p align="center"><img id="BannerImage" src="cid:bannerimage" class="em_img" alt="merry Christmas"
+										   style="display:block; color:#000000;" border="0" width="100%" height="100%">
+					</p>
+					<!--//Banner section-->
+					<p>
+						<b>FANTASTIC MASSAGE</b>
+						<table>
+							<colgroup>
+								<col span="1" style="background-color:#C8BFE7"> 
+							</colgroup>
+							<tr>
+								<td>
+									<table align="center">
+							 			<tr> 
+											<br>Thank you for using our sevice</br>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: bold">TOTAL</th>
+											<td width='50%' align="left"><b $ id="OrderTotal" ></b></td>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: normal; font-size: 11px">Order#</th>
+											<td width='50%' align="left"><b id="OrderNo" style="font-size:11px"></b></td>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: normal; font-size:11px">Delivered On</th>
+											<td width='50%' align="left"><b id="OrderDeliveredDate" style="font-size:11px"></b></td>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: normal; font-size:11px">Delivered At</th>
+											<td width='50%' align="left"><b $ id="OrderDeliveredAdd" style="font-size:11px"></b></td>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: normal">Cost of service</th>
+											<td width='50%' align="left"><b $ id ="OrderSubTotal" ></b></td>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: normal">Tax</th>
+											<td width='50%' align="left"><b $ id ="OrderTax" ></b></td>
+										</tr>
+										<tr>
+											<th width='50%' align="left" style="font-weight: normal">Promotions</th>
+											<td width='50%' align="left"><b $ id ="OrderPromotion"></b></td>
+										</tr>										
+										<tr>
+											<th width='50%' align="center"><b id="ArtistName"></b></th>
+											<td style='width:20px;' align="center">
+												<img id="ArtistPhoto" src="cid:artistimage" height='auto' bgcolor='ff0000' 
+												style='border: 1px solid #e6e6e6;border-radius:4px;display:block;font-size:13px;height:auto;outline:none;text-decoration:none;width:100%;'/>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+						</table>
+					</p>
+				</td>
+			</tr>
+			<!--//Header Section-->
+			<!--Center Section-->
+			<tr>
+				<td valign="top" align="center" bgcolor="#ffffff" style="font-family:'Open Sans', Arial, sans-serif; font-size:14px">
+					<p> Products </p>
+					<div class="tableFixHead">
+						<p id="showProducts"></p>
+					</div>
+				</td>
+			</tr>
+			<!--//Center Section-->
+			<!--Footer Section-->
+			<tr>
+				<td style="font-family:'Open Sans', Arial, sans-serif; font-size:11px; line-height:18px; color:#999999;" valign="top" align="center">
+					<a href="#" target="_blank" style="color:#999999; text-decoration:underline;">PRIVACY STATEMENT</a> |
+					<a href="#" target="_blank" style="color:#999999; text-decoration:underline;">TERMS OF SERVICE</a> |
+					<a href="#" target="_blank" style="color:#999999; text-decoration:underline;">RETURNS</a>
+					<br>© 2019 Fantastic Massage. All Rights Reserved.
+					<br>If you do not wish to receive any further emails from us, please <a href="#" target="_blank" style="text-decoration:none; color:#999999;">unsubscribe</a>
+				</td>
+			</tr>
+			<!--//Footer Section-->
+		</table>
+    </body>
+</html>
+<script type="text/javascript">
+    function loadFromAndroid() {
+        //POPULATE OrderNo
+        var orderNo = window.AndroidLoader.loadOrderNo();
+        var orderNoContainer = document.getElementById("OrderNo");
+        orderNoContainer.innerHTML = orderNo;
+        //POPULATE OrderTotal
+		var	orderTotal = window.AndroidLoader.loadOrderTotal();
+		var orderTotalContainer = document.getElementById("OrderTotal");
+        orderTotalContainer.innerHTML = "$" + orderTotal;
+        //POPULATE OrderActualDeliveredDt
+        var orderActualDeliveredDt = window.AndroidLoader.loadOrderWhenTo();
+        var orderTotalContainer = document.getElementById("OrderDeliveredDate");
+        orderTotalContainer.innerHTML = orderActualDeliveredDt;
+        //POPULATE OrderDeliveredAdd
+        var orderDeliveredAdd = window.AndroidLoader.loadOrderWhereTo();
+		orderDeliveredAdd = orderDeliveredAdd.replace("+", " ");
+        var orderDeliveredAddContainer = document.getElementById("OrderDeliveredAdd");
+        orderDeliveredAddContainer.innerHTML = orderDeliveredAdd;
+        //Populate ArtistName
+        var orderArtistName = window.AndroidLoader.loadOrderArtistName();
+        var orderArtistNameContainer = document.getElementById("ArtistName");
+        orderArtistNameContainer.innerHTML = orderArtistName;
+        //Populate OrderSubTotal
+		var	orderSubTotal = window.AndroidLoader.loadOrderSubTotal();
+		var orderSubTotalContainer = document.getElementById("OrderSubTotal");
+        orderSubTotalContainer.innerHTML = "$" + orderSubTotal;
+        //Populate Promotion
+		var	orderPromotion = window.AndroidLoader.loadOrderPromotion();
+		var orderPromotionContainer = document.getElementById("OrderPromotion");
+        orderPromotionContainer.innerHTML = "$" + orderPromotion;
+        //Populate ServiceCharge
+		var	orderTax = window.AndroidLoader.loadOrderServiceCharge();
+        var orderTaxContainer = document.getElementById("OrderTax");
+        orderTaxContainer.innerHTML = "$" + orderTax;
+		
+		
+        //GET OrderDetailsList JSON.
+        var jsonData = window.AndroidLoader.loadProductsListJson();//return list of order items
+		var oldJsonArr = JSON.parse(jsonData);
+        oldJsonArr = oldJsonArr.map(orderdt => ({"Product#": orderdt.productCk, "Product Desc": orderdt.productDesc, 
+												"Quantity": orderdt.orderDetailsQuantity, "Price": orderdt.orderDetailsFee,"Total":orderdt.orderDetailsTotal}));
+        jsonData = oldJsonArr;
+		
+		//EXTRACT HEADERS
+        var col = [];
+        for (var i = 0; i < jsonData.length; i++) {
+            for (var key in jsonData[i]) {
+                if (col.indexOf(key) === -1) {
+                    col.push(key);
+                }
+            }
+        }
+        //CREATE DYNAMIC TABLE.
+        var table = document.createElement("table");
+        //CREATE HTML TABLE HEADER ROW USING THE EXTRACTED HEADERS ABOVE.
+        var tr = table.insertRow(-1);                   // TABLE ROW.
+        for (var i = 0; i < col.length; i++) {
+            var th = document.createElement("th");      // TABLE HEADER.
+            th.innerHTML = col[i];
+            tr.appendChild(th);
+        }
+        //ADD JSON DATA TO THE TABLE AS ROWS.
+        for (var i = 0; i < jsonData.length; i++) {
+            tr = table.insertRow(-1);
+            for (var j = 0; j < col.length; j++) {
+                var tabCell = tr.insertCell(-1);
+                tabCell.innerHTML = jsonData[i][col[j]];
+            }
+        }
+        //FINALLY ADD THE NEWLY CREATED TABLE WITH JSON DATA TO A CONTAINER.
+        var divContainer = document.getElementById("showProducts");
+        divContainer.innerHTML = "";
+        divContainer.appendChild(table);
+		
+    }
+</script>

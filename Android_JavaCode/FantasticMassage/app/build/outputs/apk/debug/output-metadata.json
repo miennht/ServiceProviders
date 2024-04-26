@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "fantasticmassage.com",
+  "variantName": "debug",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "properties": [],
+      "versionCode": 51,
+      "versionName": "5.1",
+      "enabled": true,
+      "outputFile": "app-debug.apk"
+    }
+  ]
+}

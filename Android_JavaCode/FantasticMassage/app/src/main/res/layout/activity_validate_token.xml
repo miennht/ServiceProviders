@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/FMSWhite"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <ImageButton
+        android:id="@+id/validate_token_btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/FMSWhite"
+        android:src="@drawable/fms_icon_back"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.29"
+        android:orientation="vertical"
+        android:paddingTop="30dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:clickable="false"
+                android:text="Please enter 6 digits validation code you received in your email."/>
+            <EditText
+                android:id="@+id/validate_token_edtToken"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:clickable="false"
+                android:paddingLeft="10dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:orientation="horizontal"
+            android:layout_gravity="center">
+
+            <Button
+                android:id="@+id/validate_token_btnExit"
+                android:layout_width="100dp"
+                android:layout_height="36dp"
+                android:layout_marginRight="5dp"
+                android:background="@drawable/fms_button_custom"
+                android:text="Cancel"
+                android:textStyle="normal" />
+
+            <Button
+                android:id="@+id/validate_token_btnNext"
+                android:layout_width="100dp"
+                android:layout_height="36dp"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/fms_button_custom"
+                android:text="Confirm"
+                android:textStyle="normal" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

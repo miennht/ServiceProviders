@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_above="@+id/activity_map_footer_rltButton"
+    android:layout_alignParentTop="true"
+    android:layout_toRightOf="@+id/activity_map_footer_rltArtist"
+    android:paddingLeft="5dp">
+
+    <RelativeLayout
+        android:id="@+id/activity_map_footer_rltProdCat"
+        android:layout_width="140dp"
+        android:layout_height="50dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp">
+
+        <TextView
+            android:id="@+id/activity_map_footer_txtProdName"
+            style="@style/FMSTheme.Label.Small"
+            android:layout_height="wrap_content"
+            android:paddingLeft="5dp"></TextView>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="115dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="5dp"
+        android:layout_toRightOf="@+id/activity_map_footer_rltProdCat">
+
+        <TextView
+            android:id="@+id/activity_map_footer_txtProdDesc"
+            style="@style/FMSTheme.Label.Small"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textMultiLine"
+            android:paddingLeft="5dp">
+
+        </TextView>
+    </RelativeLayout>
+    <!--
+    <View
+        android:layout_width="224dp"
+        android:layout_height="0.3dp"
+        android:layout_alignBottom="@id/activity_map_footer_rltProdCat"
+        android:background="@color/FMSTextHintColor" />
+    -->
+    <RelativeLayout
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/activity_map_footer_rltProdCat"
+        android:layout_alignParentLeft="true">
+
+        <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/activity_map_footer_imgProdPhoto"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@drawable/ic_launcher"
+            app:civ_border_color="@color/FMSWhite"
+            app:civ_border_width="1dp" />
+
+        <TextView
+            android:id="@+id/activity_map_footer_txtProdPrice"
+            style="@style/FMSTheme.Label.Small"
+            android:layout_toRightOf="@+id/activity_map_footer_imgProdPhoto"
+            android:paddingLeft="5dp"></TextView>
+
+        <TextView
+            android:id="@+id/activity_map_footer_txtProdFinalPrice"
+            style="@style/FMSTheme.Label.Small"
+            android:layout_below="@+id/activity_map_footer_txtProdPrice"
+            android:layout_toRightOf="@+id/activity_map_footer_imgProdPhoto"
+            android:paddingLeft="5dp"></TextView>
+
+        <CheckBox
+            android:id="@+id/activity_map_footer_ckbProdSelected"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_below="@+id/activity_map_footer_txtProdFinalPrice"
+            android:layout_marginLeft="5dp"
+            android:layout_toRightOf="@+id/activity_map_footer_imgProdPhoto"
+            android:text="" />
+
+    </RelativeLayout>
+</RelativeLayout>
+

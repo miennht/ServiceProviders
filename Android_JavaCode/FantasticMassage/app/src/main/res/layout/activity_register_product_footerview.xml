@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/FMSWhite"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/register_product_footer_btnSaveProducts"
+        style="@style/FMSTheme.Button"
+        android:layout_width="match_parent"
+        android:text="Save products list" />
+
+    <ImageButton
+        android:id="@+id/register_product_footer_btnNext"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_gravity="right"
+        android:src="@drawable/fms_icon_next" />
+
+</LinearLayout>

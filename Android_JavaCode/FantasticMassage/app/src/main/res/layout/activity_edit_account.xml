@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/FMSWhite"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/activity_edit_account_btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left|top"
+        android:background="#000000"
+        android:src="@drawable/fms_icon_back" />
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:orientation="vertical"
+        android:showDividers="beginning"
+        android:paddingTop="10dp"
+        android:paddingLeft="20dp"
+        android:paddingBottom="10dp"
+        android:background="@color/FMSBackgroundColor">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            // this is your first layout to put the big image
+            // use src or backgroud image as per requirement
+
+            <LinearLayout
+                android:background="@color/FMSBackgroundColor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+                <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/activity_edit_account_imgPhoto"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:src="@drawable/ic_launcher"
+                    app:civ_border_color="@color/FMSWhite"
+                    app:civ_border_width="1dp"
+                    android:layout_gravity="center"/>
+            </LinearLayout>
+
+            // this is your bottom layout
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+            </LinearLayout>
+        </LinearLayout>
+
+        // This is the imageview which overlay the first LinearLayout
+
+        <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:layout_gravity="bottom|left"
+            android:src="@drawable/fms_icon_edit"
+            app:civ_border_color="@color/FMSWhite"
+            app:civ_border_width="1dp" />
+    </FrameLayout>
+    <LinearLayout
+        android:id="@+id/activity_edit_account_lytFirstName"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        android:paddingLeft="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="First Name"
+            android:theme="@style/FMSTheme.Label" />
+
+        <EditText
+            android:id="@+id/activity_edit_account_edtFirstName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:focusable="false"
+            android:gravity="left"
+            android:theme="@style/FMSTheme.Text" />
+    </LinearLayout>
+    <View style="@style/FMSTheme.Divider"/>
+    <LinearLayout
+        android:id="@+id/activity_edit_account_lytLastName"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        android:paddingLeft="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Last Name"
+            android:theme="@style/FMSTheme.Label" />
+
+        <EditText
+            android:id="@+id/activity_edit_account_edtLastName"
+            style="@android:style/Widget.DeviceDefault.AutoCompleteTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:focusable="false"
+            android:gravity="left"
+            android:theme="@style/FMSTheme.Text" />
+    </LinearLayout>
+    <View style="@style/FMSTheme.Divider"/>
+    <LinearLayout
+        android:id="@+id/activity_edit_account_lytPhone"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        android:paddingLeft="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mobile Phone"
+            android:theme="@style/FMSTheme.Label" />
+
+        <EditText
+            android:id="@+id/activity_edit_account_edtPhone"
+            style="@android:style/Widget.DeviceDefault.AutoCompleteTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:focusable="false"
+            android:gravity="left"
+            android:theme="@style/FMSTheme.Text" />
+    </LinearLayout>
+    <View style="@style/FMSTheme.Divider"/>
+    <!--
+    <LinearLayout
+        android:id="@+id/activity_edit_account_lytPassword"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        android:paddingLeft="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Password"
+            android:theme="@style/FMSTheme.Label" />
+
+        <EditText
+            android:id="@+id/activity_edit_account_edtPassword"
+            style="@android:style/Widget.DeviceDefault.AutoCompleteTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:color="@color/FMSTextHintColor"
+            android:focusable="false"
+            android:gravity="left"
+            android:inputType="textPassword" />
+    </LinearLayout>
+    -->
+</LinearLayout>

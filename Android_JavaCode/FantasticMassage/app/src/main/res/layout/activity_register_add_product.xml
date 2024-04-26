@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fragment_register_customer_profile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical"
+    android:padding="5dp"
+    android:weightSum="1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/FMSWhite"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="67dp"
+            android:orientation="vertical">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:gravity="left"
+                android:text="Which services do you provide?" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:orientation="horizontal">
+                <RadioGroup
+                    android:id="@+id/register_arts_rdogrpCat"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@null"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+                    <RadioButton
+                        android:id="@+id/register_arts_rdoNail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.20"
+                        android:text="Nail" />
+                    <RadioButton
+                        android:id="@+id/register_arts_rdoFacial"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.20"
+                        android:text="Facial" />
+                    <RadioButton
+                        android:id="@+id/register_arts_rdoMassage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.20"
+                        android:checked="false"
+                        android:text="Massage" />
+                    <RadioButton
+                        android:id="@+id/register_arts_rdoHair"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.20"
+                        android:text="Hair" />
+                    <RadioButton
+                        android:id="@+id/register_arts_rdoOther"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="0.20"
+                        android:text="Other" />
+                </RadioGroup>
+                <requestFocus />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:orientation="vertical">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:gravity="left"
+                android:text="Enter service types (if any), ex: Manicure, Pedicure, Body Massage, Foot Massage, Makeup" />
+
+            <EditText
+                android:id="@+id/register_arts_txtType"
+                style="@style/FMSTheme.Text"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:orientation="vertical">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:gravity="left"
+                android:text="Enter service unit (if any), ex: 1 nail or 30 mins massage" />
+            <EditText
+                android:id="@+id/register_arts_txtTypeSup"
+                style="@style/FMSTheme.Text"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:background="@null">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:layout_marginRight="5dp"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="170dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/FMSTheme.Label"
+                        android:text="Description" />
+
+                    <EditText
+                        android:id="@+id/register_arts_txtDesc"
+                        style="@style/FMSTheme.Text"
+                        android:layout_width="match_parent"
+                        android:layout_height="145dp"
+                        android:padding="10dp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:orientation="horizontal">
+                        <TextView
+                            style="@style/FMSTheme.Label"
+                            android:layout_width="70dp"
+                            android:layout_gravity="top"
+                            android:text="Price" />
+                        <EditText
+                            android:id="@+id/register_arts_txtPrice"
+                            style="@style/FMSTheme.Text"
+                            android:layout_width="110dp"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberDecimal" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/FMSTheme.Label"
+                            android:layout_width="70dp"
+                            android:gravity="left"
+                            android:text="Final Price" />
+
+                        <EditText
+                            android:id="@+id/register_arts_txtFinalPrice"
+                            style="@style/FMSTheme.Text"
+                            android:layout_width="110dp"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberDecimal" />
+
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <View
+                android:layout_width="0.3dp"
+                android:layout_height="302dp"
+                android:background="@color/FMSBlack" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:layout_marginLeft="5dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        style="@style/FMSTheme.Label"
+                        android:text="Select the service photo" />
+                    <ImageView
+                        android:id="@+id/register_arts_imgPhoto"
+                        android:layout_width="wrap_content"
+                        android:layout_height="100dp"/>
+                    <Button
+                        android:id="@+id/register_arts_btnImage"
+                        style="@style/FMSTheme.Button.Small"
+                        android:layout_marginTop="5dp"
+                        android:text="Change Image" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/FMSTheme.Label"
+                            android:layout_width="70dp"
+                            android:text="% Discount" />
+
+                        <EditText
+                            android:id="@+id/register_arts_txtPromotion"
+                            style="@style/FMSTheme.Text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberDecimal" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/FMSTheme.Label"
+                            android:layout_width="45dp"
+                            android:text="End by" />
+
+                        <EditText
+                            android:id="@+id/register_arts_txtPromotionTermDate"
+                            style="@style/FMSTheme.Text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="mm/dd/yyyy"
+                            android:inputType="date" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.3dp"
+            android:background="#000000" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:clickable="true">
+            <Button
+                android:id="@+id/register_arts_btnCancel"
+                style="@style/FMSTheme.Button"
+                android:layout_marginRight="5dp"
+                android:text="Cancel" />
+
+            <Button
+                android:id="@+id/register_arts_btnSubmit"
+                style="@style/FMSTheme.Button"
+                android:layout_marginLeft="5dp"
+                android:text="Submit" />
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="FMSBlack">#000000</color>
+    <color name="FMSWhite">#ffffff</color>
+    <color name="FMSLabelColor">#6F6F6F</color>
+    <color name="FMSTextHintColor">#C3C3C3</color>
+    <color name="FMSBackgroundColor">#F0F0F0</color>
+    <color name="FMSBackgroundLavender">#C8BFE7</color>
+    <color name="FMSTextLavender">#A349A3</color>
+    <color name="FMSTextGreen">#009688</color>
+    <color name="FMSTextErrorRed">#ED1C24</color>
+
+    <string name="app_name">FANTASTIC MASSAGE</string>
+    <string name="login_lbl">LOGIN</string>
+    <string name="bgcheck_lbl">YOUR PREFERENCES</string>
+    <string name="register_init_lbl">CREATE AN ACCOUNT</string>
+    <string name="register_lbl">CREATE AN ACCOUNT</string>
+    <string name="register_customer_lbl">REGISTER CUSTOMER</string>
+    <string name="register_product_lbl">REGISTER PRODUCT</string>
+    <string name="register_payment_lbl">ADD PAYMENT</string>
+    <string name="register_payment_details_lbl">ADD CARD</string>
+    <string name="welcomeback_lbl">WELCOME BACK</string>
+    <string name="forget_password_lbl">FORGET PASSWORD</string>
+    <string name="gps_network_not_enabled">GPS and Network are not available, do you want to turn them on?</string>
+    <string name="Q1">How many times would you like to get service per week?</string>
+    <string name="Q2">Where would you like to get service?</string>
+    <string name="title_activity_edit_account">EDIT ACCOUNT</string>
+    <string name="title_activity_orders">YOUR ORDERS</string>
+    <string name="title_activity_menu_payment">PAYMENT</string>
+    <string name="map_mnuPayment">PAYMENT</string>
+    <string name="map_mnuSettings">SETTINGS</string>
+    <string name="map_mnuOrders">YOUR ORDERS</string>
+    <string name="map_mnuHelp">HELPS</string>
+    <string name="map_mnuExit">LOG OUT</string>
+    <string name="orders_tabPast">PAST ORDER</string>
+    <string name="orders_tabUpcoming">UPCOMING ORDER</string>
+    <string name="payments_tabPast">PAST PAYMENT</string>
+    <string name="payments_tabUpcoming">UPCOMING PAYMENT</string>
+    <string name="orders_btnBackToOrder">BACK TO ORDERS LIST</string>
+    <string name="title_activity_uiextended">UIExtendedActivity</string>
+    <string name="google_map_API_key">AIzaSyCz0TDyoNtWleTQDeeUPrOC7hUkbHKvyn4</string>
+    <string name="url_scheme">http</string>
+    <string name="url_host1">FantasticMassge.com</string>
+    <string name="url_host2">www.FantasticMassge.com</string>
+    <string name="url_pathPrefix">/login/forgetpassword</string>
+    <string name="fms_mail_host">smtp.gmail.com</string>
+    <string name="fms_mail_port">587</string>
+    <string name="fms_map_marker">R.drawable.fms_icon_marker2</string>
+    <string name="fms_currency">$</string>
+    <string-array name="spnPreferenceQ2">
+        <item>Home</item>
+        <item>Therapist center</item>
+        <item>Other</item>
+    </string-array>
+</resources>

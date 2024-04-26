@@ -1,0 +1,195 @@
+<!--  
+**Added on: 	3/28/2023 
+**Added by: 	Mien Nguyen
+**Description: 	Gradle wrapper cannot figure aws dependencies (refer to build.gradle file) so switch to Maven. 
+**				"mvn package" is running successfully.
+**				Note: This is a web project and supposed to be packaged as .war file to deploy to server, the WEB-INF/lib files are being referred to
+**              However, the .jar file versions in WEB-INF/lib can be different from versions in this pom.xml file, which is mainly for aws
+**Modified date:5/17/2023
+**Modified by:	Mien Nguyen
+**Description:	Fixed bug of java.lang.NoSuchMethodError: org.glassfish.jersey.message.internal.Http Header Reader.nextToken() by adding "<scope>provided</scope>" to javax-servlet-api
+**				And, clear the Tomcat local server
+**Modified date:5/14/2023
+**Modified by:	Mien Nguyen
+**Description:	Bug above was not fixed due to the conflict of jersey version in WEB-INF/lib (used jersey-server.jar, jersey-common.jar, jersey-client.jar) and pom.xml (used jersey-server-2.14.jar, jersey-common-2.14.jar, jersey-client-2.14.jar.
+**				Change jersey versions to both place to 2.17, bug fixed.	
+**Modified date:5/14/2023
+**Modified by:	Mien Nguyen
+**Description:	Removed guava 2.22.2 from WEB-INF/lib			
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.fms.FMSRestfulWS</groupId>
+  <artifactId>com.fms.FMSRestfulWS</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <packaging>war</packaging>
+  <build>
+    <sourceDirectory>src</sourceDirectory>
+    <resources>
+      <resource>
+        <directory>src</directory>
+        <excludes>
+          <exclude>**/*.java</exclude>
+        </excludes>
+      </resource>
+    </resources>
+    <plugins>
+      <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.5.1</version>
+        <configuration>
+          <source>1.8</source>
+          <target>1.8</target>
+        </configuration>
+      </plugin>
+      <plugin>
+        <artifactId>maven-war-plugin</artifactId>
+        <version>3.2.3</version>
+        <configuration>
+          <warSourceDirectory>WebContent</warSourceDirectory>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+  <properties>
+  	  <jersey.version>2.17</jersey.version>
+      <aws.java.sdk.version>2.20.32</aws.java.sdk.version>
+      <junit5.version>5.8.1</junit5.version>
+  </properties>
+  <dependencyManagement>
+      <dependencies>
+          <dependency>
+              <groupId>software.amazon.awssdk</groupId>
+              <artifactId>bom</artifactId>
+              <version>${aws.java.sdk.version}</version>
+              <type>pom</type>
+              <scope>import</scope>
+          </dependency>
+      </dependencies>
+  </dependencyManagement>
+  <dependencies>
+	  <dependency>
+       	  <groupId>com.microsoft.sqlserver</groupId>
+       	  <artifactId>mssql-jdbc</artifactId>
+       	  <version>6.4.0.jre8</version>
+      </dependency>
+      <dependency>
+       	  <groupId>org.glassfish.jersey.containers</groupId>
+       	  <artifactId>jersey-container-servlet</artifactId>
+       	  <version>${jersey.version}</version>
+      </dependency>
+      <dependency>
+       	  <groupId>org.glassfish.jersey.core</groupId>
+       	  <artifactId>jersey-server</artifactId>
+       	  <version>${jersey.version}</version>
+      </dependency>
+      <dependency>
+       	  <groupId>org.glassfish.jersey.core</groupId>
+       	  <artifactId>jersey-client</artifactId>
+       	  <version>${jersey.version}</version>
+      </dependency>
+      
+      <dependency>
+       	  <groupId>org.glassfish.jersey.core</groupId>
+       	  <artifactId>jersey-common</artifactId>
+       	  <version>${jersey.version}</version>
+      </dependency>
+      
+      <dependency>
+       	  <groupId>org.glassfish.jersey.media</groupId>
+       	  <artifactId>jersey-media-multipart</artifactId>
+       	  <version>${jersey.version}</version>
+      </dependency>
+      
+      <dependency>
+       	  <groupId>javax.servlet</groupId>
+       	  <artifactId>javax.servlet-api</artifactId>
+       	  <version>3.0.1</version>
+       	  <scope>provided</scope><!--The javax.servlet-api.jar is required for Jersey just for compile time.-->
+       	  						 <!--For runtime, it will be using whatever .jar is in the classpath of my servlet containers (Tomcat - servlet-api.jar).  -->
+      </dependency>
+	  <!-- https://mvnrepository.com/artifact/se.jiderhamn.classloader-leak-prevention/classloader-leak-prevention-servlet3 -->
+	  <dependency>
+		  <groupId>se.jiderhamn.classloader-leak-prevention</groupId>
+		  <artifactId>classloader-leak-prevention-servlet</artifactId>
+		  <version>2.7.0</version>
+	  </dependency>
+
+
+      <dependency>
+       	  <groupId>com.google.code.gson</groupId>
+       	  <artifactId>gson</artifactId>
+       	  <version>2.7</version>
+      </dependency>
+      
+      <dependency>
+       	  <groupId>org.json</groupId>
+       	  <artifactId>json</artifactId>
+       	  <version>20171018</version>
+      </dependency>
+      <dependency>
+       	  <groupId>org.apache.logging.log4j</groupId>
+       	  <artifactId>log4j-core</artifactId>
+       	  <version>2.14.1</version>
+      </dependency>
+      <dependency>
+       	  <groupId>org.apache.logging.log4j</groupId>
+       	  <artifactId>log4j-api</artifactId>
+       	  <version>2.14.1</version>
+      </dependency>
+	  <dependency>
+       	  <groupId>com.braintreepayments.gateway</groupId>
+       	  <artifactId>braintree-java</artifactId>
+       	  <version>3.0.0</version>
+      </dependency>
+      <dependency>
+       	  <groupId>com.stripe</groupId>
+       	  <artifactId>stripe-java</artifactId>
+       	  <version>20.50.0</version>
+      </dependency>
+	  <dependency>
+          <groupId>software.amazon.awssdk</groupId>
+          <artifactId>s3</artifactId>
+          <exclusions>
+              <exclusion>
+                  <groupId>software.amazon.awssdk</groupId>
+                  <artifactId>netty-nio-client</artifactId>
+              </exclusion>
+              <exclusion>
+                  <groupId>software.amazon.awssdk</groupId>
+                  <artifactId>apache-client</artifactId>
+              </exclusion>
+          </exclusions>
+      </dependency>
+	  <dependency>
+          <groupId>software.amazon.awssdk</groupId>
+          <artifactId>sts</artifactId>
+          <exclusions>
+              <exclusion>
+                  <groupId>software.amazon.awssdk</groupId>
+                  <artifactId>netty-nio-client</artifactId>
+              </exclusion>
+              <exclusion>
+                  <groupId>software.amazon.awssdk</groupId>
+                  <artifactId>apache-client</artifactId>
+              </exclusion>
+          </exclusions>
+      </dependency>
+      <dependency>
+          <groupId>software.amazon.awssdk</groupId>
+          <artifactId>auth</artifactId>
+      </dependency>
+      <dependency>
+          <groupId>software.amazon.awssdk</groupId>
+          <artifactId>url-connection-client</artifactId>
+      </dependency>
+
+      <!-- Test Dependencies -->
+      <dependency>
+          <groupId>org.junit.jupiter</groupId>
+          <artifactId>junit-jupiter</artifactId>
+          <version>${junit5.version}</version>
+          <scope>test</scope>
+      </dependency>
+  </dependencies>
+</project>

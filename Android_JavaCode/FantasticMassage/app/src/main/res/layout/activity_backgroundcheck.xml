@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+
+    <!-- Create a divider -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#99D9EA" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="10dp"
+        android:text="@string/bgcheck_lbl"
+        android:textAlignment="center"
+        android:textColor="#0080FF"
+        android:textSize="25sp" />
+
+    <TableLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        android:paddingTop="10dp"
+        android:shrinkColumns="1"
+        android:stretchColumns="1" >
+
+        <TableRow>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_column="1"
+                android:layout_weight="3"
+                android:padding="3dip"
+                android:text="@string/Q1"
+                android:textSize="20sp" />
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:background="@color/FMSWhite"
+                android:gravity="left"
+                android:hint="3"
+                android:inputType="number"
+                android:padding="3dip"
+                android:textSize="18sp" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_column="1"
+                android:layout_weight="3"
+                android:padding="3dip"
+                android:text="@string/Q2"
+                android:textSize="20sp" />
+
+            <Spinner
+                android:id="@+id/spnQ2"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:background="@color/FMSWhite"
+                android:gravity="right"
+                android:padding="3dip"
+                android:textSize="20sp" />
+        </TableRow>
+    </TableLayout>
+
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="#00000000"
+        android:scaleType="center"
+        android:src="@drawable/fms_icon_continue5" />
+
+</LinearLayout>

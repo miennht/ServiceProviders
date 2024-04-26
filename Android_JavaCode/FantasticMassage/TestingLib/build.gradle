@@ -1,0 +1,10 @@
+apply plugin: 'java-library'
+
+dependencies {
+    // use whatever the current version is...
+    compile 'com.sun.mail:android-mail:1.6.4'
+    compile 'com.sun.mail:android-activation:1.6.4'
+}
+
+sourceCompatibility = "8"
+targetCompatibility = "8"

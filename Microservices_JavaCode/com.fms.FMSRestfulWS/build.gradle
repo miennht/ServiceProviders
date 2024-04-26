@@ -1,0 +1,50 @@
+apply plugin: 'java'
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+sourceSets {
+    main.java.srcDirs = ['src']
+    main.resources.srcDirs = ['src']
+    test.java.srcDirs = ['tests/java']
+    test.resources.srcDirs = ['tests/resources']
+}
+/*Added date: 	3/25/2023 
+**Added by: 	Mien Nguyen
+**Description: 	The code below was added on 3/25/2023 since "gradlew build" failed. 
+**				Open the 'gradle-wrapper.properties' file and set the distributionUrl: distributionUrl=https\://services.gradle.org/distributions/gradle-8.0.2-bin.zip
+**				After adding the dependencies, "gradlew build" is successful. 
+**				"gradlew compileJava" is successfully.
+**Modified date:5/13/2023
+**Modified by:	Mien Nguyen
+**Description:	Gradle wrapper cannot figure aws dependencies so switch to Maven.
+**				Change version on 5/10/2023, reversed on 5/13/2013				
+*/
+repositories {
+    mavenLocal()
+    mavenCentral()
+}
+dependencies{
+	implementation 'com.microsoft.sqlserver:mssql-jdbc:6.4.0.jre8'
+	implementation 'org.glassfish.jersey.containers:jersey-container-servlet:2.14'
+	
+	implementation 'org.glassfish.jersey.core:jersey-server:2.14'
+	implementation 'org.glassfish.jersey.core:jersey-client:2.14'
+	implementation 'org.glassfish.jersey.core:jersey-common:2.14'
+	
+	implementation 'org.glassfish.jersey.media:jersey-media-multipart:2.17'
+	
+	implementation 'javax.servlet:javax.servlet-api:3.0.1'
+	
+    implementation 'org.apache.logging.log4j:log4j-api:2.14.1'
+    implementation 'org.apache.logging.log4j:log4j-core:2.14.1'
+    
+    implementation 'com.google.code.gson:gson:2.7'
+    implementation 'org.json:json:20171018'
+    
+    implementation 'com.braintreepayments.gateway:braintree-java:3.+'
+    implementation 'com.stripe:stripe-java:20.50.0'
+
+    implementation platform('software.amazon.awssdk:bom:2.20.32') 	//To automatically manage module versions (currently all modules have the same version, but this may not always be the case) we recommend you use the Bill of Materials.
+    implementation 'software.amazon.awssdk:s3'						// Then individual modules may omit the version from their dependency statement
+    //implementation 'software.amazon.awssdk:aws-sdk-java:2.20.32'	//Import the whole SDK into your project (includes ALL services)
+    implementation 'software.amazon.awssdk:url-connection-client'
+}

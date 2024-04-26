@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/FMSWhite"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/activity_edit_phoneconfirmation_btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left|top"
+        android:background="#000000"
+        android:src="@drawable/fms_icon_back" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="vertical">
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:orientation="vertical"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingBottom="50dp"
+        android:showDividers="beginning">
+
+        <TextView
+            android:id="@+id/activity_edit_phoneconfirmation_txtConfirmCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter the 4-digit code sent to you at "
+            android:theme="@style/FMSTheme.Label" />
+
+        <EditText
+            android:id="@+id/activity_edit_phoneconfirmation_edtConfirmCode"
+            style="@android:style/Widget.DeviceDefault.AutoCompleteTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="false"
+            android:gravity="left"
+            android:theme="@style/FMSTheme.Text" />
+
+        <TextView
+            android:id="@+id/activity_edit_phoneconfirmation_txtError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:theme="@style/FMSTheme.TextError" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:clickable="true"
+        android:orientation="horizontal"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp">
+
+        <Button
+            android:id="@+id/activity_edit_phoneconfirmation_btnConfirm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:layout_weight="0.5"
+            android:background="#000000"
+            android:text="Confirm"
+            android:textColor="@color/FMSWhite" />
+
+        <Button
+            android:id="@+id/activity_edit_phoneconfirmation_btnResend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="0.5"
+            android:background="#000000"
+            android:text="Resend Code"
+            android:textColor="@color/FMSWhite" />
+    </LinearLayout>
+</LinearLayout>

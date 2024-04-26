@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/FMSWhite"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/activity_settings_btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left|top"
+        android:background="#000000"
+        android:src="@drawable/fms_icon_back" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:background="@null"
+        android:orientation="vertical"
+        android:paddingBottom="10dp"
+        android:paddingLeft="20dp"
+        android:paddingTop="10dp"
+        android:showDividers="beginning">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="73dp"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:paddingTop="10dp">
+
+                <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/activity_settings_imgPhoto"
+                    android:layout_width="70dp"
+                    android:layout_height="70dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_launcher"
+                    app:civ_border_color="@color/FMSWhite"
+                    app:civ_border_width="1dp" />
+
+            </LinearLayout>
+
+            // this is your bottom layout
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:paddingLeft="10dp">
+
+                <TextView
+                    android:id="@+id/activity_settings_txtFullName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.33"
+                    android:text="First Name"
+                    android:theme="@style/FMSTheme.Label" />
+
+                <TextView
+                    android:id="@+id/activity_settings_txtPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.33"
+                    android:text="First Name"
+                    android:theme="@style/FMSTheme.Label" />
+
+                <TextView
+                    android:id="@+id/activity_settings_txtEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.33"
+                    android:text="First Name"
+                    android:theme="@style/FMSTheme.Label" />
+            </LinearLayout>
+        </LinearLayout>
+
+        // This is the imageview which overlay the first LinearLayout
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@color/FMSBackgroundColor"
+        android:orientation="vertical"
+        android:paddingLeft="20dp"
+        android:showDividers="beginning">
+
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.1dp"
+        android:layout_weight="0"
+        android:background="@color/FMSLabelColor"  />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        android:paddingBottom="20dp"
+        android:paddingLeft="20dp"
+        android:paddingTop="20dp"
+        android:showDividers="beginning">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="41dp"
+            android:text="Privacy Settings"
+            android:theme="@style/FMSTheme.Text" />
+
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.1dp"
+        android:layout_weight="0.0"
+        android:background="@color/FMSLabelColor" />
+
+</LinearLayout>

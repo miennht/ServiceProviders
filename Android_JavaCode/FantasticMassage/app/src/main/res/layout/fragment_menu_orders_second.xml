@@ -1,0 +1,175 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/FMSBackgroundColor">
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:text="Order #:" />
+                <TextView
+                    android:id="@+id/fragment_menu_orders_second_txtOrderNumber"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="10dp"
+                    android:text="" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:text="Ordered date:" />
+                <TextView
+                    android:id="@+id/fragment_menu_orders_second_txtOrderDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="10dp"
+                    android:text="" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:showDividers="beginning">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="Total Amount" />
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="@string/fms_currency" />
+            <EditText
+                android:id="@+id/fragment_menu_orders_second_txtTotalAmount"
+                style="@style/FMSTheme.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="SubTotal" />
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="@string/fms_currency" />
+            <EditText
+                android:id="@+id/fragment_menu_orders_second_txtSubTotal"
+                style="@style/FMSTheme.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="Tax" />
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="@string/fms_currency" />
+            <EditText
+                android:id="@+id/fragment_menu_orders_second_txtTax"
+                style="@style/FMSTheme.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right">
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="Promotions" />
+            <TextView
+                style="@style/FMSTheme.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:text="@string/fms_currency" />
+            <EditText
+                android:id="@+id/fragment_menu_orders_second_txtPromotion"
+                style="@style/FMSTheme.Text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"/>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+            <TextView
+                android:layout_width="85dp"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:text="Product #" />
+            <TextView
+                android:layout_width="85dp"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:text="Quantity" />
+            <TextView
+                android:layout_width="85dp"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:text="Fee" />
+            <TextView
+                android:layout_width="85dp"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:text="Sub Total" />
+        </LinearLayout>
+        <ListView
+            android:id="@+id/fragment_menu_orders_second_lstOrderDetailsList"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="10dp" />
+        <Button
+            android:id="@+id/fragment_menu_orders_second_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:background="@drawable/fms_button_custom"
+            android:text="@string/orders_btnBackToOrder"
+            android:layout_gravity="right" />
+    </LinearLayout>
+</ScrollView>

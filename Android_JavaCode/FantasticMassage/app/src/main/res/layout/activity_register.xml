@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/FMSWhite"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="105dp"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:minWidth="65dp"
+                android:text="Email" />
+
+            <TextView
+                android:layout_width="17dp"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:minWidth="65dp"
+                android:text="*"
+                android:textColor="@color/FMSTextErrorRed" />
+
+            <EditText
+                android:id="@+id/register_edtEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:paddingLeft="10dp"
+                android:inputType="text"
+                android:hint="name@email.com">
+                <requestFocus />
+            </EditText>
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.3dp"
+            android:background="#000000" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="105dp"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:minWidth="65dp"
+                android:text="Password" />
+
+            <TextView
+                android:layout_width="17dp"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:minWidth="65dp"
+                android:text="*"
+                android:textColor="@color/FMSTextErrorRed"/>
+
+            <EditText
+                android:id="@+id/register_edtPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:paddingLeft="10dp"
+                android:inputType="textPassword"
+                android:hint="******"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.3dp"
+            android:background="#000000"></View>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="105dp"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:minWidth="65dp"
+                android:text="Mobile" />
+
+            <TextView
+                android:layout_width="17dp"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:minWidth="65dp"
+                android:text="*"
+                android:textColor="@color/FMSTextErrorRed"/>
+
+            <EditText
+                android:id="@+id/register_edtMobile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="888-888-8888"
+                android:paddingLeft="10dp" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.3dp"
+            android:background="#000000"></View>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Secure passwords are at least 6 characters long, include at least 2 numbers and at least 2 letters"
+                android:theme="@style/FMSTheme.Label" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:clickable="true">
+
+        <Button
+            android:id="@+id/register_btnCancel"
+            style="@style/FMSTheme.Button"
+            android:layout_marginRight="5dp"
+            android:text="Cancel" />
+
+        <Button
+            android:id="@+id/register_btnNext"
+            style="@style/FMSTheme.Button"
+            android:layout_marginLeft="5dp"
+            android:text="Next" />
+    </LinearLayout>
+
+</LinearLayout>
